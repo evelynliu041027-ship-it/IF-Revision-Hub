@@ -358,7 +358,7 @@
       "source": "Lecture 2 · 原创练习（非官方）",
       "minutes": 3,
       "created": "2026-12-18",
-      "context": "Closed-book. Round final exchange rates to four decimal places and percentages to two decimal places. Retain full precision in intermediate calculations. Show workings and units; interpret where requested.",
+      "context": "Closed-book. 3 minutes. Show workings and interpret where requested. The original micro-retest did not specify decimal-place requirements.",
       "questions": [
         {
           "id": "l02-set07-q1",
@@ -572,7 +572,7 @@
       "prompt": "Explain how to identify whether a currency is overvalued or undervalued.",
       "answer": "A currency is overvalued if its actual value exceeds its PPP-implied value, and undervalued if its actual value is below its PPP-implied value. When the target currency is the unit currency, an actual exchange rate above the PPP-implied rate indicates overvaluation; a lower rate indicates undervaluation.",
       "cn": "目标货币放分母，比较市场价值与理论价值。估值不是跨时间升贬值。",
-      "memo": "两个汇率同时取倒数；Actual > PPP → Overvalued; Actual < PPP → Undervalued. (Actual / PPP − 1) × 100%.",
+      "memo": "目标货币放分母；若不是，两个汇率同时取倒数。Actual > PPP → Overvalued; Actual < PPP → Undervalued. (Actual / PPP − 1) × 100%.",
       "stage": 1,
       "section": "Stage 1 · LOOP & Absolute PPP"
     },
