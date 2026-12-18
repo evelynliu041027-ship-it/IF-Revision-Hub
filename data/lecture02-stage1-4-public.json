@@ -1,0 +1,1532 @@
+{
+  "version": 1,
+  "lecture": 2,
+  "title": "Lecture 2 · Stage 1–4 Public Study Pack",
+  "asOf": "2026-12-18",
+  "sourceScope": "Stage 1–3 original practice and notes; Stage 4 Lecture 2 P16–24, Revision P4 and Seminar 1 concepts. No past-paper question text or private attempts.",
+  "sets": [
+    {
+      "id": "l02-set01",
+      "lecture": 2,
+      "title": "Stage 1 · LOOP & Absolute PPP",
+      "source": "Lecture 2 P5–12 / Seminar 1 concepts · Original practice, not an official past paper",
+      "minutes": 15,
+      "created": "2026-12-17",
+      "context": "Closed-book. Show formulas, working, currency units and English interpretations. Round percentage answers to two decimal places.",
+      "questions": [
+        {
+          "id": "l02-set01-q1",
+          "prompt": "An identical laptop costs GBP 600 in the UK and USD 780 in the US. The spot rate is 1.40 USD/GBP. (a) Which market is cheaper in USD terms? Show your working. (2) (b) Identify the arbitrage opportunity and explain how it promotes the law of one price, assuming no transport costs or trade restrictions. (3)",
+          "max": 5,
+          "solution": "(a) UK price = 600 × 1.40 = USD 840 (1); US price USD 780, cheaper by USD 60 (1). (b) Buy in the US and sell in the UK (1). Demand in the US increases, putting upward pressure on US prices (1); supply in the UK increases, putting downward pressure on UK prices, promoting convergence (1).",
+          "topic": "LOOP & arbitrage",
+          "memo": "统一货币再比较；明确买卖方向；低价市场 demand ↑，高价市场 supply ↑。",
+          "related": [
+            "l02-set02-q1"
+          ]
+        },
+        {
+          "id": "l02-set01-q2",
+          "prompt": "A comparable consumption basket costs USD 150 in the US and GBP 100 in the UK. The actual exchange rate is 1.20 USD/GBP. (a) Calculate the internal and external purchasing power of USD 1, expressed in baskets. (3) (b) Calculate the absolute PPP-implied exchange rate in USD/GBP. (2)",
+          "max": 5,
+          "solution": "(a) Internal = 1/150 = 0.006667 baskets (1). USD 1 = 1/1.20 = GBP 0.833333 (1); external = 0.833333/100 = 0.008333 baskets (1). (b) S_PPP = 150/100 (1) = 1.50 USD/GBP (1).",
+          "topic": "Purchasing power & Absolute PPP",
+          "memo": "先换钱再买东西；检查分母；所需报价单位决定价格比方向。",
+          "related": [
+            "l02-set02-q2"
+          ]
+        },
+        {
+          "id": "l02-set01-q3",
+          "prompt": "The actual spot rate is 8.00 CNY/USD, while the PPP-implied rate is 6.40 CNY/USD. Calculate and interpret the percentage overvaluation or undervaluation of (a) USD against CNY (3) and (b) CNY against USD (3). Use the PPP-implied currency value as the benchmark.",
+          "max": 6,
+          "solution": "(a) (8.00/6.40−1)×100%=25.00% (formula 1, result 1); USD is overvalued against CNY by 25% (1). (b) (6.40/8.00−1)×100%=−20.00% (formula 1, result 1); CNY is undervalued against USD by 20% (1).",
+          "topic": "Currency valuation",
+          "memo": "目标货币放分母；理论价值作基准；正高负低；不能只改符号。",
+          "related": [
+            "l02-set02-q3",
+            "l02-set03-q4",
+            "l02-set04-q4"
+          ]
+        },
+        {
+          "id": "l02-set01-q4",
+          "prompt": "Explain how absolute PPP extends the law of one price. Then explain why the Big Mac Index is useful but imperfect as a measure of PPP. (4)",
+          "max": 4,
+          "solution": "LOOP concerns one identical product (1); absolute PPP extends it to a comparable basket/equal purchasing power (1). Big Macs provide a broadly standardised, easily comparable product (1); local non-tradable input costs such as labour and rent differ or one product is not representative of a whole basket (1).",
+          "topic": "Absolute PPP & Big Mac Index",
+          "memo": "单一商品 vs 可比商品篮子；可比较但非完美；回答两个要求。",
+          "related": [
+            "l02-set02-q4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l02-set02",
+      "lecture": 2,
+      "title": "Stage 1 · Targeted Retest 02",
+      "source": "Lecture 2 P5–12 · Original targeted practice",
+      "minutes": 10,
+      "created": "2026-12-17",
+      "context": "Closed-book. Show formulas, working, currency units and interpretations in English. Round percentages to two decimal places.",
+      "questions": [
+        {
+          "id": "l02-set02-q1",
+          "prompt": "An identical camera costs CAD 450 in Canada and USD 360 in the US. The spot rate is 1.40 CAD/USD. Identify the cheaper market in CAD terms, state the arbitrage trade and explain the demand, supply and price adjustments in both markets. (4)",
+          "max": 4,
+          "solution": "US price = 504 CAD; Canada is cheaper (1). Buy in Canada and sell in the US (1). Demand and price rise in Canada (1); supply rises and price falls in the US, promoting convergence (1).",
+          "topic": "LOOP & arbitrage",
+          "memo": "低价买入、高价卖出。",
+          "related": [
+            "l02-set01-q1"
+          ]
+        },
+        {
+          "id": "l02-set02-q2",
+          "prompt": "A basket costs USD 200 in the US and GBP 125 in the UK. The actual rate is 1.25 USD/GBP. Calculate the internal and external purchasing power of USD 1 in baskets. (3)",
+          "max": 3,
+          "solution": "IPP = 1/200 = 0.005 baskets (1); USD 1 = GBP 0.8 (1); EPP = 0.8/125 = 0.0064 baskets (1).",
+          "topic": "Purchasing power",
+          "memo": "先换钱再买东西；检查乘法。",
+          "related": [
+            "l02-set01-q2"
+          ]
+        },
+        {
+          "id": "l02-set02-q3",
+          "prompt": "The actual exchange rate is 1.20 USD/EUR and the PPP-implied rate is 1.50 USD/EUR. Calculate and interpret the percentage valuation of (a) EUR against USD (3) and (b) USD against EUR (3), using the PPP-implied value as the benchmark.",
+          "max": 6,
+          "solution": "EUR: (1.20/1.50−1)×100%=−20%, undervalued (3). USD: (1.50/1.20−1)×100%=25%, overvalued (3). Each: formula 1, result 1, interpretation 1.",
+          "topic": "Currency valuation",
+          "memo": "目标货币为单位货币；理论价值作分母；正高负低。",
+          "related": [
+            "l02-set01-q3"
+          ]
+        },
+        {
+          "id": "l02-set02-q4",
+          "prompt": "Explain why the Big Mac Index is useful for assessing currency valuation and give one reason why it is an imperfect measure of PPP. (2)",
+          "max": 2,
+          "solution": "A broadly standardised product permits cross-country price comparisons (1); local labour/rent costs differ or a single product does not represent a full basket (1).",
+          "topic": "Big Mac Index",
+          "memo": "相对标准化；当地成本或代表性限制。",
+          "related": [
+            "l02-set01-q4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l02-set03",
+      "lecture": 2,
+      "title": "Stage 2 · Relative PPP Assessment 03",
+      "source": "Lecture 2 P13–15 / Revision P4, P15 · Original assessment",
+      "minutes": 20,
+      "created": "2026-12-17",
+      "context": "Closed-book. Calculators are allowed. Show all formulas, calculations, currency units and interpretations in English. Round exchange rates to four decimal places and percentages to two decimal places. Use the exact PPP formula unless instructed otherwise.",
+      "questions": [
+        {
+          "id": "l02-set03-q1",
+          "prompt": "(a) Explain the difference between absolute PPP and relative PPP. (2) (b) Explain why the currency of a country with a relatively higher inflation rate is expected to depreciate according to PPP. (2)",
+          "max": 4,
+          "solution": "(a) Absolute PPP relates exchange rate levels to relative price levels (1); relative PPP relates changes in exchange rates to inflation differentials (1). (b) Higher relative inflation lowers relative purchasing power (1); under PPP the higher-inflation currency is expected to depreciate relative to the other currency (1).",
+          "topic": "Relative PPP theory",
+          "memo": "价格水平 vs 价格变化；两个 explain 都需完成。",
+          "related": [
+            "l02-set04-q1"
+          ]
+        },
+        {
+          "id": "l02-set03-q2",
+          "prompt": "The expected annual inflation rate in Canada is 2%, while the expected annual inflation rate in the US is 6%. According to relative PPP, calculate and interpret the expected percentage change in the value of: (a) CAD against USD. (3) (b) USD against CAD. (3)",
+          "max": 6,
+          "solution": "(a) (1.06/1.02−1)×100%=+3.92%; CAD is expected to appreciate against USD by 3.92%. (b) (1.02/1.06−1)×100%=−3.77%; USD is expected to depreciate against CAD by 3.77%. Each: formula 1, result 1, interpretation 1.",
+          "topic": "Currency appreciation & depreciation",
+          "memo": "目标货币放分母；高通胀货币相对贬值；calculate AND interpret。",
+          "related": [
+            "l02-set04-q2"
+          ]
+        },
+        {
+          "id": "l02-set03-q3",
+          "prompt": "The current spot exchange rate is 1.25 USD/GBP. Expected annual inflation is 3% in the US and 8% in the UK. (a) Calculate the PPP-implied exchange rate one year from now in USD/GBP. (2) (b) Calculate and interpret the expected percentage change in GBP against USD using the exact PPP formula. (2) (c) Calculate the expected percentage change using the approximate PPP formula. (1)",
+          "max": 5,
+          "solution": "(a) 1.25×1.03/1.08 = 1.1921 USD/GBP (2). (b) (1.03/1.08−1)×100%=−4.63%; GBP is expected to depreciate against USD by 4.63% (2). (c) 3%−8%=−5% (1).",
+          "topic": "Exchange rate forecasting",
+          "memo": "精确公式保留1+I；近似差值保留负号；汇率四位小数。",
+          "related": [
+            "l02-set04-q3"
+          ]
+        },
+        {
+          "id": "l02-set03-q4",
+          "prompt": "One year ago, the spot exchange rate was 5.00 BRL/USD. Over the past year, inflation was 12% in Brazil and 4% in the US. The current actual spot exchange rate is 5.80 BRL/USD. (a) Calculate today's PPP-implied exchange rate. (2) (b) Calculate and interpret the percentage overvaluation or undervaluation of USD against BRL relative to its PPP-implied value. (2) (c) Calculate and interpret the percentage overvaluation or undervaluation of BRL against USD relative to its PPP-implied value. (2)",
+          "max": 6,
+          "solution": "(a) S_PPP=5×1.12/1.04=5.3846 BRL/USD (2). (b) (5.8/(5×1.12/1.04)−1)×100%=+7.71%; USD is overvalued against BRL by 7.71% relative to PPP (2). (c) ((5×1.12/1.04)/5.8−1)×100%=−7.16%; BRL is undervalued against USD by 7.16% relative to PPP (2). Keep full precision; reverse both quotes when targeting BRL.",
+          "topic": "PPP & currency misvaluation",
+          "memo": "Initial 只用于推导 PPP；估值必须使用同一时间的 Actual 和 PPP。",
+          "related": [
+            "l02-set04-q4",
+            "l02-benchmark-q3"
+          ]
+        },
+        {
+          "id": "l02-set03-q5",
+          "prompt": "The current exchange rate is 1.60 AUD/EUR. Annual inflation is expected to remain constant at 5% in Australia and 2% in the Eurozone over the next three years. (a) Calculate the expected exchange rate in AUD/EUR at the end of Year 1. (2) (b) Calculate the expected exchange rate in AUD/EUR at the end of Year 3. (2)",
+          "max": 4,
+          "solution": "(a) 1.60×1.05/1.02=1.6471 AUD/EUR (2). (b) 1.60×(1.05/1.02)^3=1.7454 AUD/EUR (2).",
+          "topic": "Multi-period PPP",
+          "memo": "恒定年通胀才可用指数 n；最终汇率四位小数及货币单位。",
+          "related": [
+            "l02-set04-q3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l02-set04",
+      "lecture": 2,
+      "title": "Stage 2 · Targeted Retest 04",
+      "source": "Lecture 2 P13–15 · Original targeted practice",
+      "minutes": 12,
+      "created": "2026-12-17",
+      "context": "Closed-book. Use the exact PPP formula unless instructed otherwise. Retain full precision in intermediate calculations. Round final exchange rates to four decimal places and percentages to two decimal places. Show currency units and English interpretations where required.",
+      "questions": [
+        {
+          "id": "l02-set04-q1",
+          "prompt": "Explain why a currency with a relatively higher inflation rate is expected to depreciate according to relative PPP.",
+          "max": 2,
+          "solution": "Higher relative inflation reduces the currency’s purchasing power relative to another currency (1). Under relative PPP, the higher-inflation currency is expected to depreciate against the other currency (1).",
+          "topic": "Economic reasoning",
+          "memo": "Higher relative inflation → lower relative purchasing power → depreciation.",
+          "related": [
+            "l02-set03-q1"
+          ]
+        },
+        {
+          "id": "l02-set04-q2",
+          "prompt": "Expected annual inflation is 3% in Switzerland and 9% in the US. Calculate and interpret the expected percentage change in the value of: (a) CHF against USD. (2) (b) USD against CHF. (2)",
+          "max": 4,
+          "solution": "(a) (1.09/1.03−1)×100%=+5.83%; CHF is expected to appreciate against USD by 5.83%. (b) (1.03/1.09−1)×100%=−5.50%; USD is expected to depreciate against CHF by 5.50%. Each: calculation 1, interpretation 1.",
+          "topic": "Currency appreciation & depreciation",
+          "memo": "确认目标货币，计算正负号并写英文解释。",
+          "related": [
+            "l02-set03-q2"
+          ]
+        },
+        {
+          "id": "l02-set04-q3",
+          "prompt": "The current spot rate is 1.70 CAD/GBP. Annual inflation is expected to remain constant at 2% in Canada and 7% in the UK. (a) Calculate the PPP-implied exchange rate at the end of Year 1. (1) (b) Calculate and interpret the expected percentage change in GBP against CAD using the exact formula. (2) (c) Calculate the expected percentage change using the approximate formula. (1) (d) Calculate the PPP-implied exchange rate at the end of Year 3. (1)",
+          "max": 5,
+          "solution": "(a) 1.7×1.02/1.07=1.6206 CAD/GBP (1). (b) (1.02/1.07−1)×100%=−4.67%; GBP is expected to depreciate against CAD by 4.67% (2). (c) 2%−7%=−5% (1). (d) 1.7×(1.02/1.07)^3=1.4726 CAD/GBP (1).",
+          "topic": "Forecasting, exact & approximate, multi-period",
+          "memo": "不要提前舍入；汇率四位小数和单位；高通胀货币贬值。",
+          "related": [
+            "l02-set03-q3",
+            "l02-set03-q5"
+          ]
+        },
+        {
+          "id": "l02-set04-q4",
+          "prompt": "One year ago, the spot exchange rate was 4.00 MYR/USD. Over the past year, inflation was 8% in Malaysia and 3% in the US. The current actual exchange rate is 4.50 MYR/USD. Calculate the PPP-implied exchange rate as part of your working. Then calculate and interpret the percentage valuation of: (a) USD against MYR. (2) (b) MYR against USD. (2) Use the PPP-implied currency value as the benchmark.",
+          "max": 4,
+          "solution": "S_PPP=4×1.08/1.03=4.1942 MYR/USD. (a) (4.5/(4×1.08/1.03)−1)×100%=+7.29%; USD is overvalued against MYR by 7.29% relative to PPP (2). (b) Reverse both current quotes: S_PPP=103/432 USD/MYR, S_actual=1/4.5=2/9 USD/MYR. ((2/9)/(103/432)−1)×100%=−6.80%; MYR is undervalued against USD by 6.80% relative to PPP (2).",
+          "topic": "Currency misvaluation & benchmark",
+          "memo": "圈出 valuation；比较 Actual 与 PPP，而不是 Initial；若 Actual 4.50 没用到，检查题意。",
+          "related": [
+            "l02-set03-q4",
+            "l02-benchmark-q1",
+            "l02-benchmark-q2",
+            "l02-benchmark-q3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l02-benchmark",
+      "lecture": 2,
+      "title": "Benchmark · 三点识别专项",
+      "source": "Stage 2 Benchmark interactive drill · Original supplementary practice",
+      "minutes": 3,
+      "created": "2026-12-18",
+      "context": "Initial rate = 4.0000 MYR/USD; PPP-implied rate = 4.1942 MYR/USD; current actual rate = 4.5000 MYR/USD. Identify the benchmark only.",
+      "questions": [
+        {
+          "id": "l02-benchmark-q1",
+          "prompt": "How much has the USD actually appreciated over the past year? Which rate is the benchmark: Initial, PPP-implied, or Actual?",
+          "max": 1,
+          "solution": "Initial rate = 4.0000; compare Actual vs Initial.",
+          "topic": "Benchmark recognition",
+          "memo": "跨时间变化以 Initial 为基准；同时间估值以 PPP 为基准。",
+          "related": [
+            "l02-set04-q4"
+          ]
+        },
+        {
+          "id": "l02-benchmark-q2",
+          "prompt": "How much should the USD have appreciated according to relative PPP? Which rate is the benchmark: Initial, PPP-implied, or Actual?",
+          "max": 1,
+          "solution": "Initial rate = 4.0000; compare PPP vs Initial.",
+          "topic": "Benchmark recognition",
+          "memo": "跨时间变化以 Initial 为基准；同时间估值以 PPP 为基准。",
+          "related": [
+            "l02-set04-q4"
+          ]
+        },
+        {
+          "id": "l02-benchmark-q3",
+          "prompt": "By what percentage is the USD overvalued relative to PPP? Which rate is the benchmark: Initial, PPP-implied, or Actual?",
+          "max": 1,
+          "solution": "PPP-implied rate = 4.1942; compare Actual vs PPP.",
+          "topic": "Benchmark recognition",
+          "memo": "跨时间变化以 Initial 为基准；同时间估值以 PPP 为基准。",
+          "related": [
+            "l02-set04-q4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l02-set05",
+      "lecture": 2,
+      "title": "Stage 2 · Mini Test 05（精简版）",
+      "source": "Lecture 2 P13–15 · Mini Test 05 精简版，替代20分版本",
+      "minutes": 8,
+      "created": "2026-12-18",
+      "context": "Closed-book. Round final exchange rates to four decimal places and percentages to two decimal places. Retain full precision in intermediate calculations. Show workings and units; interpret where requested.",
+      "questions": [
+        {
+          "id": "l02-set05-q1",
+          "prompt": "One year ago, the spot exchange rate was 18.00 MXN/USD. Over the past year, inflation was 10% in Mexico and 4% in the US. The current actual exchange rate is 18.50 MXN/USD. (a) Calculate the current PPP-implied exchange rate. (2 marks) (b) Calculate and interpret the percentage valuation of MXN against USD relative to its PPP-implied value. (4 marks)",
+          "max": 6,
+          "solution": "(a) 18×1.10/1.04=495/26=19.0385 MXN/USD. (b) Target MXN: reciprocal rates S_PPP=26/495 and S_actual=2/37 USD/MXN. V=(S_actual/S_PPP−1)×100%=+2.91%. The MXN is overvalued against the USD by 2.91% relative to its PPP-implied value. Not appreciation. (a) formula and correct final value/units: 2; (b) reciprocal, benchmark/formula, result, interpretation: 1 each.",
+          "topic": "Relative PPP & currency misvaluation",
+          "memo": "同一时间点 Actual vs PPP；不要写 appreciated。",
+          "related": [
+            "l02-set04-q4",
+            "l02-set03-q4"
+          ]
+        },
+        {
+          "id": "l02-set05-q2",
+          "prompt": "The current spot exchange rate is 1.50 CAD/EUR. Expected inflation: Canada 6% in Year 1, 2% in Year 2; Eurozone 3% in Year 1, 5% in Year 2. Calculate the PPP-implied exchange rate at the end of Year 2. Then calculate and interpret the expected percentage change in the value of CAD against EUR over the entire two-year period.",
+          "max": 4,
+          "solution": "S1=1.50×1.06/1.03=1.543689… CAD/EUR. S2=1.50×1.06/1.03×1.02/1.05=5406/3605=1.499583911…=1.4996 CAD/EUR. CAD as unit currency: (1.50/S2−1)×100%=+0.0277469…%=+0.03%. The CAD is expected to appreciate slightly against the EUR by 0.03% over the two-year period according to relative PPP. Marks: forecast 2; target conversion 0.5; percentage working 0.5; numerical result 0.5; interpretation 0.5.",
+          "topic": "Multi-period PPP",
+          "memo": "逐年相乘；中间不舍入；微小变化不是零。",
+          "related": [
+            "l02-set03-q5",
+            "l02-set04-q3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l02-set06",
+      "lecture": 2,
+      "title": "Stage 3 · Real Exchange Rate Assessment 06（最终版）",
+      "source": "Lecture 2 P25–26 / Revision P5 · 原创最终版，替代早期06",
+      "minutes": 10,
+      "created": "2026-12-18",
+      "context": "Closed-book. Calculators are allowed. Show all formulas, calculations and relevant units. Retain full precision in intermediate calculations. Round final exchange rates to four decimal places.",
+      "questions": [
+        {
+          "id": "l02-set06-q1",
+          "prompt": "A comparable basket of goods costs CAD 240 in Canada and USD 200 in the US. The initial nominal exchange rate is 1.44 CAD/USD. Over the next year, inflation is expected to be 5% in Canada and 2% in the US. Assume that relative PPP holds. (a) Calculate the initial real exchange rate. (2 marks) (b) Calculate the nominal exchange rate and real exchange rate at the end of Year 1. (4 marks)",
+          "max": 6,
+          "solution": "(a) q0=1.44×200/240=1.2000 (dimensionless). (b) P_CAD,1=252 CAD; P_USD,1=204 USD. S1=1.44×1.05/1.02=126/85=1.4824 CAD/USD. q1=S1×204/252=1.2000 (dimensionless). RPPP offsets relative inflation, so q1=q0. No CAD/USD unit for q.",
+          "topic": "Real exchange rate calculation",
+          "memo": "价格比与报价反向；通胀比与报价同向；q 无货币单位。",
+          "related": []
+        },
+        {
+          "id": "l02-set06-q2",
+          "prompt": "UK price level: GBP 100 in Year 0, GBP 110 in Year 1. US price level: USD 120 in Year 0, USD 132 in Year 1. Actual nominal exchange rate: 1.32 USD/GBP in Year 0, 1.20 USD/GBP in Year 1. Calculate the real exchange rates in Year 0 and Year 1. Determine whether absolute PPP holds in each year and whether relative PPP holds over the period. Justify your answers.",
+          "max": 4,
+          "solution": "q0=1.32×100/120=1.1000; q1=1.20×110/132=1.0000. Absolute PPP holds in Year 1 but not in Year 0 because q equals one only in Year 1. Relative PPP does not hold over the period because q changes. Use actual S1, not a PPP-predicted rate.",
+          "topic": "Testing absolute & relative PPP",
+          "memo": "Absolute: q=1 at a given time. Relative: q1=q0. 已知实际汇率时不要先假设RPPP成立。",
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "l02-set07",
+      "lecture": 2,
+      "title": "Stage 2–3 · Micro Retest 07",
+      "source": "Lecture 2 · 原创练习（非官方）",
+      "minutes": 3,
+      "created": "2026-12-18",
+      "context": "Closed-book. Round final exchange rates to four decimal places and percentages to two decimal places. Retain full precision in intermediate calculations. Show workings and units; interpret where requested.",
+      "questions": [
+        {
+          "id": "l02-set07-q1",
+          "prompt": "The valuation of EUR against USD relative to its PPP-implied value is −3.25%. Interpret this result in English.",
+          "max": 1,
+          "solution": "The EUR is undervalued against the USD by 3.25% relative to its PPP-implied value.",
+          "topic": "Interpretation",
+          "memo": "负数估值是 undervalued，不是 depreciated。",
+          "related": [
+            "l02-set05-q1"
+          ]
+        },
+        {
+          "id": "l02-set07-q2",
+          "prompt": "The initial exchange rate is 1.50 CAD/EUR, and the PPP-implied exchange rate two years later is 1.4996 CAD/EUR. Treat both quoted values as exact. Calculate and interpret the expected percentage change in CAD against EUR.",
+          "max": 2,
+          "solution": "(1.50/1.4996−1)×100%=+0.0266738…%=+0.03%. The CAD is expected to appreciate against the EUR by approximately 0.03% over two years.",
+          "topic": "Precision & expected change",
+          "memo": "初始汇率为基准；目标CAD在分母；保留精度。",
+          "related": [
+            "l02-set05-q2"
+          ]
+        },
+        {
+          "id": "l02-set07-q3",
+          "prompt": "The nominal exchange rate is 1.25 USD/GBP. A comparable basket costs GBP 100 in the UK and USD 110 in the US. Calculate the real exchange rate and state whether absolute PPP holds.",
+          "max": 2,
+          "solution": "q=1.25×100/110=1.1364 (dimensionless). Absolute PPP does not hold because q≠1.",
+          "topic": "Real exchange rate & units",
+          "memo": "实际汇率没有货币单位。",
+          "related": [
+            "l02-set06-q1",
+            "l02-set06-q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l02-interpretation-recall",
+      "lecture": 2,
+      "title": "速记卡 · Appreciation vs. Overvaluation（三点识别）",
+      "source": "Lecture 2 · 术语辨析与答题模板（非计分练习，自测用）",
+      "minutes": 3,
+      "created": "2026-12-18",
+      "context": "【先选点，再计算】\n① Initial = 初始实际汇率；② PPP-implied = 终点理论汇率；③ Actual = 终点实际汇率。\n③ vs ①：实际跨期变化；② vs ①：PPP预测跨期变化；③ vs ②：同期估值。\n共同前提：目标货币为单位货币（明确数值报价的分母），必要时两个汇率同时取倒数。统一公式 (Value−Benchmark)/Benchmark ×100%。\n跨时间 → appreciation/depreciation；同一时间实际与理论 → overvaluation/undervaluation。",
+      "questions": [
+        {
+          "id": "l02-interpretation-recall-q1",
+          "prompt": "Actual Change: which rates and benchmark should be compared? Give positive/negative English interpretation templates.",
+          "max": 1,
+          "solution": "(③−①)/①×100%. Benchmark = Initial. Positive: The [target] has appreciated against the [other] by X%. Negative: The [target] has depreciated against the [other] by X%.",
+          "topic": "Actual appreciation/depreciation",
+          "memo": "跨期实际变化，has appreciated/depreciated。",
+          "related": []
+        },
+        {
+          "id": "l02-interpretation-recall-q2",
+          "prompt": "PPP-predicted Change: which rates and benchmark should be compared? Give the English interpretation templates.",
+          "max": 1,
+          "solution": "(②−①)/①×100%. Benchmark = Initial. Positive: The [target] is expected to appreciate against the [other] by X% according to PPP. Negative: is expected to depreciate. For a retrospective theoretical prediction: should have appreciated/depreciated.",
+          "topic": "Expected appreciation/depreciation",
+          "memo": "预测跨期变化，is expected to appreciate/depreciate。",
+          "related": []
+        },
+        {
+          "id": "l02-interpretation-recall-q3",
+          "prompt": "Currency Misvaluation: which rates and benchmark should be compared? Give the English interpretation templates.",
+          "max": 1,
+          "solution": "(③−②)/②×100%. Benchmark = PPP-implied value. Positive: The [target] is overvalued against the [other] by X% relative to its PPP-implied value. Negative: is undervalued. Example: MXN is overvalued by 2.91% even though it actually depreciated by 2.70%.",
+          "topic": "Overvaluation/undervaluation",
+          "memo": "同时间实际 vs 理论，不能写 appreciated。",
+          "related": [
+            "l02-set05-q1"
+          ]
+        },
+        {
+          "id": "l02-interpretation-recall-q4",
+          "prompt": "State the calculation template for a real exchange rate and explain the conditions for absolute and relative PPP.",
+          "max": 1,
+          "solution": "For S=A/B (units of A per unit of B), q=S×P_B/P_A, dimensionless. Absolute PPP: q=1. Relative PPP: q1=q0, not necessarily 1. If actual S1 is given, use it to test RPPP; only predict S1 via PPP when assumption is stated.",
+          "topic": "Real exchange rate quick recall",
+          "memo": "q 无 CAD/USD 等货币单位；level vs change。",
+          "related": [
+            "l02-set06-q1",
+            "l02-set06-q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l02-stage4-recall",
+      "lecture": 2,
+      "title": "Stage 4 · PPP Deviations 理论自测（原创，未作答）",
+      "source": "Lecture 2 P16–24; Revision P4; Seminar 1 concepts",
+      "minutes": 12,
+      "created": "2026-12-18",
+      "context": "Closed-book active recall. Answer in English; explain the mechanism, not merely list the heading. This is optional Stage 4 recall, not an official exam.",
+      "questions": [
+        {
+          "id": "l02-stage4-recall-q1",
+          "prompt": "Summarise empirical evidence on PPP in the short and long run.",
+          "max": 2,
+          "solution": "Empirical evidence suggests that short-run deviations from PPP are large and volatile. There is some evidence of long-run validity, although findings are mixed. PPP is therefore a useful long-run benchmark rather than a reliable short-run predictor of exchange rates.",
+          "topic": "Empirical evidence",
+          "memo": "短期大幅波动，长期部分支持，证据混合。",
+          "related": []
+        },
+        {
+          "id": "l02-stage4-recall-q2",
+          "prompt": "Explain how different CPI weights can weaken PPP, using a simple example.",
+          "max": 2,
+          "solution": "National consumer price indices may assign different weights to goods and services because consumption patterns differ. Differences in product quality and the inclusion of non-tradables also reduce comparability. Consequently, measured inflation differentials may not reflect changes in the price of an identical basket. For example, a 10% sushi price rise with weights of 20% and 80% raises the two CPIs by 2% and 8% if other prices are unchanged.",
+          "topic": "CPI weights",
+          "memo": "篮子权重不同。",
+          "related": []
+        },
+        {
+          "id": "l02-stage4-recall-q3",
+          "prompt": "Explain how transport costs and market segmentation can prevent price convergence.",
+          "max": 2,
+          "solution": "Transport costs can eliminate profitable arbitrage even when converted prices differ. Firms with market power can charge different prices when resale across markets is restricted.",
+          "topic": "Arbitrage / segmentation",
+          "memo": "运费挡套利；企业分市场定价。",
+          "related": []
+        },
+        {
+          "id": "l02-stage4-recall-q4",
+          "prompt": "Explain why financial-market and goods-market adjustment speeds differ.",
+          "max": 2,
+          "solution": "Exchange rates respond rapidly to new information and policy changes in financial markets, while goods prices may be sticky in the short run. This difference in adjustment speed can produce large short-run deviations from PPP.",
+          "topic": "Sticky prices",
+          "memo": "汇率先动，商品价格后动。",
+          "related": []
+        },
+        {
+          "id": "l02-stage4-recall-q5",
+          "prompt": "Explain the productivity-differential mechanism and the role of non-tradables.",
+          "max": 2,
+          "solution": "Productivity growth is often faster in tradable industries than in non-tradable industries. Higher tradable-sector productivity can raise wages across sectors. Non-tradable firms facing higher wages without matching productivity gains raise their prices. This raises the relative price of non-tradables and can lead to systematic differences in national price levels and real exchange rates.",
+          "topic": "Productivity",
+          "memo": "生产率→工资→非贸易品价格。",
+          "related": []
+        },
+        {
+          "id": "l02-stage4-recall-q6",
+          "prompt": "Give two empirical testing limitations and two other exchange-rate determinants.",
+          "max": 2,
+          "solution": "Testing: short samples and technical/statistical limitations (inappropriate price indices also accepted). Other determinants: any two of interest rates, relative incomes, government controls, expectations.",
+          "topic": "Empirical testing and other factors",
+          "memo": "区分检验与现实原因。",
+          "related": []
+        }
+      ]
+    }
+  ],
+  "attempts": [],
+  "recallNotes": [
+    {
+      "id": "l02-n01",
+      "lecture": 2,
+      "page": "P2–4",
+      "title": "International Parity Conditions 国际平价理论",
+      "prompt": "What are international parity conditions?",
+      "answer": "International parity conditions are economic theories that link exchange rates, price levels and interest rates.",
+      "cn": "本章关注价格水平与汇率之间的关系。",
+      "memo": "Exchange rates + price levels + interest rates.",
+      "stage": 1,
+      "section": "Stage 1 · LOOP & Absolute PPP"
+    },
+    {
+      "id": "l02-n02",
+      "lecture": 2,
+      "page": "P5–8",
+      "title": "Law of One Price 一价定律",
+      "prompt": "State the law of one price and explain its mechanism.",
+      "answer": "The law of one price states that identical goods or services should sell for the same price when expressed in a common currency, provided that trade is unrestricted and transportation costs are absent. Arbitrage raises demand in the cheaper market and increases supply in the more expensive market, putting pressure on prices to converge.",
+      "cn": "同一商品在统一货币下价格相同。低买高卖推动价格趋同。",
+      "memo": "Identical goods → common currency → buy cheap/sell expensive → price convergence.",
+      "stage": 1,
+      "section": "Stage 1 · LOOP & Absolute PPP"
+    },
+    {
+      "id": "l02-n03",
+      "lecture": 2,
+      "page": "P9–10",
+      "title": "Internal and External Purchasing Power 内外部购买力",
+      "prompt": "Distinguish internal and external purchasing power.",
+      "answer": "Internal purchasing power is the quantity of goods and services that one unit of currency can purchase at home. External purchasing power is the quantity that it can purchase abroad after conversion into foreign currency.",
+      "cn": "国内直接买；国外先换钱再买。",
+      "memo": "IPP = 1/P_A; EPP = 1/(S_A/B × P_B), for one unit of A.",
+      "stage": 1,
+      "section": "Stage 1 · LOOP & Absolute PPP"
+    },
+    {
+      "id": "l02-n04",
+      "lecture": 2,
+      "page": "P10",
+      "title": "Absolute PPP 绝对购买力平价",
+      "prompt": "Define absolute PPP and distinguish it from LOOP.",
+      "answer": "Absolute purchasing power parity states that the exchange rate adjusts to equalise the internal and external purchasing powers of a currency. It extends the law of one price from an individual good to a comparable basket of goods and services. The PPP-implied exchange rate equals the ratio of the two price levels.",
+      "cn": "LOOP 单商品；绝对PPP 可比商品篮子。不能直接比较任意基期 CPI。",
+      "memo": "Equal purchasing power; comparable basket; price ratio.",
+      "stage": 1,
+      "section": "Stage 1 · LOOP & Absolute PPP"
+    },
+    {
+      "id": "l02-n05",
+      "lecture": 2,
+      "page": "P11",
+      "title": "Overvaluation & Undervaluation 高估与低估",
+      "prompt": "Explain how to identify whether a currency is overvalued or undervalued.",
+      "answer": "A currency is overvalued if its actual value exceeds its PPP-implied value, and undervalued if its actual value is below its PPP-implied value. When the target currency is the unit currency, an actual exchange rate above the PPP-implied rate indicates overvaluation; a lower rate indicates undervaluation.",
+      "cn": "目标货币放分母，比较市场价值与理论价值。估值不是跨时间升贬值。",
+      "memo": "两个汇率同时取倒数；Actual > PPP → Overvalued; Actual < PPP → Undervalued. (Actual / PPP − 1) × 100%.",
+      "stage": 1,
+      "section": "Stage 1 · LOOP & Absolute PPP"
+    },
+    {
+      "id": "l02-n06",
+      "lecture": 2,
+      "page": "P12",
+      "title": "Big Mac Index 巨无霸指数",
+      "prompt": "Explain the Big Mac Index and one limitation.",
+      "answer": "The Big Mac Index uses the prices of a broadly standardised product across countries to estimate a PPP-implied exchange rate and assess currency misvaluation. It is only a rough indicator because local non-tradable input costs, such as rent and labour, differ across countries, and the product does not represent a full consumption basket.",
+      "cn": "产品相对标准化便于跨国比较；人工、租金、税收、市场环境与代表性限制。",
+      "memo": "One product; comparable benchmark; local costs; not a perfect PPP measure.",
+      "stage": 1,
+      "section": "Stage 1 · LOOP & Absolute PPP"
+    },
+    {
+      "id": "l02-n07",
+      "lecture": 2,
+      "page": "P13–14",
+      "title": "Relative PPP 相对购买力平价",
+      "prompt": "What is relative purchasing power parity?",
+      "answer": "Relative purchasing power parity states that changes in exchange rates over time are related to inflation rate differentials between two countries.",
+      "cn": "通胀差异与汇率变化；不要求初始绝对PPP成立。",
+      "memo": "Relative price changes → exchange rate changes.",
+      "stage": 2,
+      "section": "Stage 2 · Relative PPP"
+    },
+    {
+      "id": "l02-n08",
+      "lecture": 2,
+      "page": "P13–14",
+      "title": "Inflation and depreciation 通胀与贬值",
+      "prompt": "Why does higher inflation lead to currency depreciation under PPP?",
+      "answer": "Higher inflation reduces the purchasing power of a currency relative to another currency. According to PPP, the higher-inflation country’s currency is therefore expected to depreciate.",
+      "cn": "比较两个国家的通胀率；不是说有通胀就一定贬值。",
+      "memo": "Higher relative inflation → lower relative purchasing power → depreciation under PPP.",
+      "stage": 2,
+      "section": "Stage 2 · Relative PPP"
+    },
+    {
+      "id": "l02-n09",
+      "lecture": 2,
+      "page": "P13–15",
+      "title": "Absolute vs Relative PPP",
+      "prompt": "Distinguish absolute PPP from relative PPP.",
+      "answer": "Absolute PPP relates exchange rate levels to relative price levels, whereas relative PPP relates changes in exchange rates to inflation rate differentials. Relative PPP does not require absolute PPP to hold initially.",
+      "cn": "价格水平 vs 价格变化；相对PPP成立不意味着绝对PPP成立。",
+      "memo": "Level vs change.",
+      "stage": 2,
+      "section": "Stage 2 · Relative PPP"
+    },
+    {
+      "id": "l02-n10",
+      "lecture": 2,
+      "page": "P14–15",
+      "title": "Exact vs Approximate PPP",
+      "prompt": "Why can the approximate PPP formula be less accurate at high inflation rates?",
+      "answer": "The approximate formula assumes that one plus the inflation rate of the unit-currency country is approximately equal to one. This simplification may create larger errors when that inflation rate is high and the inflation differential is large.",
+      "cn": "精确变化率为 (I_A−I_B)/(1+I_B)。近似忽略分母；误差也取决于通胀差。",
+      "memo": "Exact denominator = 1 + unit-currency inflation.",
+      "stage": 2,
+      "section": "Stage 2 · Relative PPP"
+    },
+    {
+      "id": "l02-n11",
+      "lecture": 2,
+      "page": "P13–15 + Stage 1",
+      "title": "Depreciation vs Undervaluation",
+      "prompt": "Distinguish currency depreciation from currency undervaluation.",
+      "answer": "Depreciation refers to a fall in the value of a currency over time, whereas undervaluation occurs when its actual value is below its PPP-implied value.",
+      "cn": "跨时间比较 vs 同一时间实际与理论比较。",
+      "memo": "Past value vs theoretical value.",
+      "stage": 2,
+      "section": "Stage 2 · Relative PPP"
+    },
+    {
+      "id": "l02-n12",
+      "lecture": 2,
+      "page": "Stage 2 synthesis",
+      "title": "Benchmark 三点识别",
+      "prompt": "How do you distinguish actual change, PPP-predicted change and currency misvaluation?",
+      "answer": "Actual currency change compares the current actual exchange rate with the initial rate. PPP-predicted change compares the PPP-implied rate with the initial rate. Currency misvaluation compares the current actual rate with the PPP-implied rate at the same date. Express the target currency as the unit currency before interpreting the sign.",
+      "cn": "先选点再计算。①Initial ②PPP ③Actual。",
+      "memo": "Actual change ③ vs ①; PPP change ② vs ①; misvaluation ③ vs ②.",
+      "stage": 2,
+      "section": "Stage 2 · Relative PPP"
+    },
+    {
+      "id": "l02-n13",
+      "lecture": 2,
+      "stage": 2,
+      "page": "Stage 2 application",
+      "title": "Reciprocal Quotation 倒数报价",
+      "prompt": "How do you change the target currency when calculating a percentage change?",
+      "answer": "Take the reciprocal of both exchange rates so that the target currency becomes the unit currency. Keep the same benchmark and calculate the percentage change using unrounded values.",
+      "cn": "同一兑换关系换一个观察角度。先预测再取倒数，与先取倒数并交换通胀率位置再预测完全等价。",
+      "memo": "两个汇率都取倒数；不要直接对百分比取倒数或只改符号。",
+      "section": "Stage 2 · Relative PPP"
+    },
+    {
+      "id": "l02-n14",
+      "lecture": 2,
+      "stage": 2,
+      "page": "Stage 2 synthesis",
+      "title": "Interpretation 时态与术语",
+      "prompt": "Distinguish actual appreciation, predicted appreciation and overvaluation.",
+      "answer": "The currency has appreciated against another currency if its actual value has risen over time. It is expected to appreciate if its predicted future value is higher than its initial value. It is overvalued if its actual value exceeds its contemporaneous PPP-implied value.",
+      "cn": "三点法：③实际 vs ①初始＝已经升贬；②理论 vs ①初始＝预计升贬；③实际 vs ②同期理论＝高低估。回顾过去的理论预测用 should have appreciated/depreciated。",
+      "memo": "跨时间＝change；同时间实际比理论＝valuation。",
+      "section": "Stage 2 · Relative PPP"
+    },
+    {
+      "id": "l02-n15",
+      "lecture": 2,
+      "stage": 3,
+      "page": "P25–26",
+      "title": "Nominal vs Real Exchange Rate 名义与实际汇率",
+      "prompt": "Distinguish nominal and real exchange rates.",
+      "answer": "The nominal exchange rate measures the value of one currency in terms of another. The real exchange rate adjusts the nominal rate for relative price levels and measures relative purchasing power.",
+      "cn": "名义汇率看能换多少钱；实际汇率看这些钱相对能买多少商品。红酒例：20 USD×0.8 EUR/USD÷15 EUR=1.0667，1瓶美国红酒的价值相当于1.0667瓶欧洲红酒。",
+      "memo": "Money/Money vs Goods/Goods. q 无货币单位。",
+      "section": "Stage 3 · Real Exchange Rate"
+    },
+    {
+      "id": "l02-n16",
+      "lecture": 2,
+      "stage": 3,
+      "page": "P25–26; Revision P5",
+      "title": "Absolute PPP and q",
+      "prompt": "What happens to the real exchange rate under absolute PPP?",
+      "answer": "Under absolute PPP, comparable baskets have the same price when expressed in a common currency. Therefore, the real exchange rate equals one.",
+      "cn": "同款商品篮子换成统一货币后价格完全相等。",
+      "memo": "Absolute PPP → LEVEL → q=1.",
+      "section": "Stage 3 · Real Exchange Rate"
+    },
+    {
+      "id": "l02-n17",
+      "lecture": 2,
+      "stage": 3,
+      "page": "P25–26; Revision P5",
+      "title": "Relative PPP and q",
+      "prompt": "What happens to the real exchange rate under relative PPP? Can absolute PPP fail?",
+      "answer": "Under relative PPP, nominal exchange rate changes exactly offset inflation differentials. The real exchange rate therefore remains constant over time, but need not equal one. Relative PPP can hold without absolute PPP.",
+      "cn": "起点 q=1.2，终点仍然1.2，就是相对PPP成立；两期都不满足绝对PPP。",
+      "memo": "Relative PPP → CHANGE → q1=q0; Δq=0, not q=0.",
+      "section": "Stage 3 · Real Exchange Rate"
+    },
+    {
+      "id": "l02-n18",
+      "lecture": 2,
+      "stage": 3,
+      "page": "Revision P5; Seminar 1 Q3",
+      "title": "Testing PPP 五步答题",
+      "prompt": "How do you calculate and compare real exchange rates at two dates?",
+      "answer": "Identify the quotation; compute q0; calculate S1 using relative PPP if it is assumed, otherwise use the given actual S1; update both price levels; compute q1. Absolute PPP holds at a date if q=1. Relative PPP holds over the period if q1=q0.",
+      "cn": "画Year 0/Year 1表格，逐行填S、P_A、P_B、q。题目若给出实际新汇率并要求检验，不可用PPP预测替代实际数据。",
+      "memo": "q=S×P_B/P_A；价格比例与报价排列相反。S有单位、q无货币单位。",
+      "section": "Stage 3 · Real Exchange Rate"
+    },
+    {
+      "id": "l02-n19",
+      "lecture": 2,
+      "stage": 4,
+      "page": "P16–18",
+      "title": "Empirical consensus 实证共识",
+      "prompt": "What does empirical evidence suggest about PPP in the short and long run?",
+      "answer": "Empirical evidence suggests that short-run deviations from PPP are large and volatile. There is some evidence of long-run validity, although findings are mixed. PPP is therefore a useful long-run benchmark rather than a reliable short-run predictor of exchange rates.",
+      "cn": "想象每天观察两条汇率线：市场线像心电图，PPP线像较平缓的参考线。一天、一个月的偏离可能很大；时间拉长可能出现回归倾向，但不能保证最终完全重合。P16–17的USD/GBP与USD/EUR图都是历史示意，不是预测。",
+      "memo": "Short run: large & volatile deviations. Long run: some validity, mixed evidence. 不写 PPP always holds in the long run.",
+      "section": "Stage 4 · Empirical Findings & PPP Deviations"
+    },
+    {
+      "id": "l02-n20",
+      "lecture": 2,
+      "stage": 4,
+      "page": "P19",
+      "title": "Short time span 样本时间跨度",
+      "prompt": "Why can a short sample make PPP difficult to validate empirically?",
+      "answer": "A short sample may fail to capture slow adjustment towards PPP. Persistent deviations can lead researchers to reject PPP even when some long-run mean reversion exists.",
+      "cn": "你只观察一趟晚点火车的前10分钟，很难知道它最后是否到站。汇率可能多年才向PPP调整，短样本未必观察得到。",
+      "memo": "Short sample → miss slow adjustment → weak evidence. 这是检验问题，不是单独的现实偏离机制。",
+      "section": "Stage 4 · Empirical Findings & PPP Deviations"
+    },
+    {
+      "id": "l02-n21",
+      "lecture": 2,
+      "stage": 4,
+      "page": "P19",
+      "title": "Technical problems 技术问题",
+      "prompt": "How can technical problems affect empirical tests of PPP?",
+      "answer": "Empirical conclusions can depend on the statistical specification, testing method and its ability to identify slow or nonlinear adjustment. Technical limitations can therefore contribute to mixed evidence on PPP.",
+      "cn": "两个人观察同一组汇率数据，但一个模型只允许快速直线回归，另一个允许长期缓慢调整，可能得出不同结论。模型例子为帮助理解，不是老师指定的检验方法。",
+      "memo": "Method/specification → test power → mixed evidence. 不把统计结果当作理论必然正确的证明。",
+      "section": "Stage 4 · Empirical Findings & PPP Deviations"
+    },
+    {
+      "id": "l02-n22",
+      "lecture": 2,
+      "stage": 4,
+      "page": "P19–21",
+      "title": "Inappropriate price indices & CPI weights 价格指数与权重",
+      "prompt": "Why can different CPI baskets weaken empirical support for PPP?",
+      "answer": "National consumer price indices may assign different weights to goods and services because consumption patterns differ. Differences in product quality and the inclusion of non-tradables also reduce comparability. Consequently, measured inflation differentials may not reflect changes in the price of an identical basket.",
+      "cn": "美国人更爱汉堡，日本人更爱寿司。假设美国寿司权重20%、日本80%，寿司涨10%，其他不变，CPI分别涨2%和8%。并非同一商品涨价幅度不同，而是购物篮不同。发展水平、商品质量也可能不同。",
+      "memo": "Different baskets/weights/quality → measured inflation differs → PPP comparison imperfect.",
+      "section": "Stage 4 · Empirical Findings & PPP Deviations"
+    },
+    {
+      "id": "l02-n23",
+      "lecture": 2,
+      "stage": 4,
+      "page": "P20",
+      "title": "Transport costs 运输成本",
+      "prompt": "How do transport costs cause deviations from PPP?",
+      "answer": "Transport costs create a wedge between prices in different countries and reduce the profitability of cross-border arbitrage. Price differences can persist when they are smaller than the cost of trading. However, transport costs alone do not explain all PPP deviations.",
+      "cn": "英国商品£100，美国$200，运费£20。若汇率£0.55/$，美国售价折合£110；从英国买并运过去花£120，套利亏£10。价格不等却没有无风险套利。若其他条件相同，从英国运到美国的盈亏平衡报价为£0.60/$，不是唯一均衡汇率。",
+      "memo": "Price gap ≤ trading cost → no profitable arbitrage → persistent price gap. 运费不是全部解释。",
+      "section": "Stage 4 · Empirical Findings & PPP Deviations"
+    },
+    {
+      "id": "l02-n24",
+      "lecture": 2,
+      "stage": 4,
+      "page": "P22",
+      "title": "Imperfect competition 不完全竞争",
+      "prompt": "How can imperfect competition and market segmentation cause PPP deviations?",
+      "answer": "Firms with market power can charge different prices across countries because consumers differ in their willingness to pay. When firms can prevent resale from low-price to high-price markets, international arbitrage cannot eliminate these differences.",
+      "cn": "同一款软件或品牌商品在甲国卖100、乙国卖150。企业知道乙国顾客愿付更高价格，并通过区域授权或销售限制阻止转卖。即使汇率不变，统一币种后仍可能长期不同价。",
+      "memo": "Market power + different willingness to pay + barriers to resale → price discrimination → PPP deviation.",
+      "section": "Stage 4 · Empirical Findings & PPP Deviations"
+    },
+    {
+      "id": "l02-n25",
+      "lecture": 2,
+      "stage": 4,
+      "page": "P22",
+      "title": "Capital vs goods market adjustment 金融市场与商品市场",
+      "prompt": "Why do exchange rates adjust more quickly than goods prices?",
+      "answer": "Exchange rates respond rapidly to new information and policy changes in financial markets, while goods prices may be sticky in the short run. This difference in adjustment speed can produce large short-run deviations from PPP.",
+      "cn": "上午央行意外发布政策消息，交易员几秒内改变报价；咖啡店仍用昨天的菜单，租约和工资也不会立即重签。汇率先动、商品价格后动，PPP短期偏离。",
+      "memo": "FX fast; goods prices sticky → short-run gap. 不要断言利率变化必然导致某方向。",
+      "section": "Stage 4 · Empirical Findings & PPP Deviations"
+    },
+    {
+      "id": "l02-n26",
+      "lecture": 2,
+      "stage": 4,
+      "page": "P19, P23",
+      "title": "Productivity differentials 生产率差异 / Balassa–Samuelson",
+      "prompt": "Explain how productivity differences can cause persistent PPP deviations.",
+      "answer": "Productivity growth is often faster in tradable industries than in non-tradable industries. Higher tradable-sector productivity can raise wages across sectors. Non-tradable firms facing higher wages without matching productivity gains raise their prices. This raises the relative price of non-tradables and can lead to systematic differences in national price levels and real exchange rates.",
+      "cn": "富国工厂机器更先进，工人一天造100台而非10台，因此工资更高。理发店也得提高工资才能留住员工，但理发速度不一定提高，于是理发价格上涨。住房、理发等服务难以跨境套利；穷国相对较便宜的非贸易品不一定代表货币错误定价。",
+      "memo": "Tradable productivity ↑ → wages ↑ → non-tradable prices ↑ → price levels differ. 机制为课件概念的解释性展开。",
+      "section": "Stage 4 · Empirical Findings & PPP Deviations"
+    },
+    {
+      "id": "l02-n27",
+      "lecture": 2,
+      "stage": 4,
+      "page": "P23; Seminar 1 Q7",
+      "title": "No substitutes for traded goods 缺乏替代品",
+      "prompt": "Why can a lack of substitutes for traded goods weaken PPP?",
+      "answer": "When traded goods have few close substitutes, consumers may continue buying them despite relative price changes. Weak substitution and limited demand adjustment can make international price differences more persistent and reduce the likelihood that PPP holds.",
+      "cn": "某种关键零件只有一种型号能用，即使进口价格涨了，工厂也不能轻松改买另一款。价格差异不会自动引发足够的替代与需求调整。",
+      "memo": "Few substitutes → weak demand response → persistent price differences. 对应 Seminar 1 Q7 的概念。",
+      "section": "Stage 4 · Empirical Findings & PPP Deviations"
+    },
+    {
+      "id": "l02-n28",
+      "lecture": 2,
+      "stage": 4,
+      "page": "P24; Seminar 1 Q6",
+      "title": "Other exchange-rate determinants 其他汇率决定因素",
+      "prompt": "Why do other determinants of exchange rates reduce the likelihood of PPP holding?",
+      "answer": "Exchange rates are influenced not only by inflation differentials but also by relative interest rates, relative income levels, government controls, expectations and their interactions. These factors affect currency demand and supply independently of current price changes, causing actual exchange rates to deviate from PPP predictions.",
+      "cn": "即使两国物价没变，投资者对未来政策的预期、资本流动、进口需求、政府限制也可能让汇率先改变。PPP只盯通胀，不是汇率的完整模型。",
+      "memo": "Interest rates · income · controls · expectations · interactions. 不写通胀完全无关。",
+      "section": "Stage 4 · Empirical Findings & PPP Deviations"
+    },
+    {
+      "id": "l02-n29",
+      "lecture": 2,
+      "stage": 4,
+      "page": "P16–24; Revision P4",
+      "title": "Essay Model Answer 论述题总模板",
+      "prompt": "Discuss empirical evidence on PPP and explain why actual rates may deviate from theoretical rates.",
+      "answer": "PPP links exchange rates to relative price levels or inflation differentials. Empirical evidence finds large and volatile short-run deviations and some, but mixed, support in the long run.\n\nFirst, different CPI weights, consumption patterns and product quality limit price-index comparability. Second, transport costs restrict profitable arbitrage. Third, firms with market power may discriminate across segmented markets. Fourth, exchange rates respond quickly to news while goods prices are sticky. Fifth, productivity differences between tradable and non-tradable sectors affect national price levels, and limited substitutes weaken demand adjustment. Finally, interest rates, income, government controls and expectations also influence exchange rates. Empirical findings may additionally depend on sample length and statistical methods.\n\nOverall, PPP is a useful long-run benchmark but an imperfect short-run forecasting tool.",
+      "cn": "开头定义→实证结论→每段选一个原因，写机制和例子→区分测量/检验问题与现实机制→结尾评价。长题将每个机制展开成独立段落；短题按题目分值选择。",
+      "memo": "Define → Evidence → Mechanisms + examples → Balanced conclusion. 不编造统计结果或承诺长期必然成立。",
+      "section": "Stage 4 · Empirical Findings & PPP Deviations"
+    }
+  ],
+  "recallFormulas": [
+    {
+      "id": "l02-f01",
+      "lecture": 2,
+      "page": "P8–10",
+      "title": "Absolute PPP / LOOP 理论汇率",
+      "prompt": "Given comparable prices P_A and P_B, calculate the PPP-implied rate in A/B.",
+      "answer": "S_PPP(A/B) = P_A / P_B",
+      "cn": "P_A、P_B为当地货币价格；A为价格货币，B为单位货币。",
+      "memo": "先写单位，A分子B分母。",
+      "example": "840 CNY / 120 USD = 7 CNY/USD.",
+      "stage": 1
+    },
+    {
+      "id": "l02-f02",
+      "lecture": 2,
+      "page": "P9–10",
+      "title": "Internal and external purchasing power",
+      "prompt": "For one unit of A, given S in A/B, calculate domestic and foreign purchasing power.",
+      "answer": "IPP_A = 1/P_A; EPP_A = (1/S_A/B) × (1/P_B)",
+      "cn": "一单位A先换成B，再购买B国篮子；绝对PPP成立时两者相等。",
+      "memo": "先换钱，再买东西；单位 baskets。",
+      "example": "100 USD、80 GBP、1.25 USD/GBP → both 0.01 baskets.",
+      "stage": 1
+    },
+    {
+      "id": "l02-f03",
+      "lecture": 2,
+      "page": "P11–12",
+      "title": "Unit currency valuation 单位货币估值",
+      "prompt": "Given actual and PPP exchange rates in A/B, calculate the valuation of B.",
+      "answer": "V_B = (S_actual / S_PPP − 1) × 100%",
+      "cn": "理论货币价值作基准；正高估负低估。",
+      "memo": "Actual−PPP，除以PPP；目标货币必须为报价分母。",
+      "example": "Actual 7.5 CNY/USD, PPP 6.5: USD +15.38%.",
+      "stage": 1
+    },
+    {
+      "id": "l02-f04",
+      "lecture": 2,
+      "page": "P11–12",
+      "title": "Price currency valuation 价格货币估值",
+      "prompt": "Given actual and PPP rates in A/B, calculate valuation of A.",
+      "answer": "V_A = (S_PPP / S_actual − 1) × 100%",
+      "cn": "两种报价同时取倒数，再用统一估值公式。",
+      "memo": "不要只反转正负号。",
+      "example": "Actual 7.5 CNY/USD, PPP 6.5: CNY −13.33%.",
+      "stage": 1
+    },
+    {
+      "id": "l02-f05",
+      "lecture": 2,
+      "page": "P14",
+      "title": "Relative PPP — Exact forecast",
+      "prompt": "Given S_t in A/B and inflation rates, forecast S_(t+T).",
+      "answer": "S_(t+T) = S_t × (1+I_A)/(1+I_B)",
+      "cn": "I_A是price currency国家通胀率；I_B是unit currency国家通胀率，时间区间一致。",
+      "memo": "按明确的货币单位排列，不机械按市场货币对名称；两边都加1。",
+      "example": "7 CNY/USD ×1.04/1.02=7.1373 CNY/USD.",
+      "stage": 2
+    },
+    {
+      "id": "l02-f06",
+      "lecture": 2,
+      "page": "P14–15",
+      "title": "Exact percentage change",
+      "prompt": "Calculate expected percentage change of B for a quotation A/B.",
+      "answer": "ΔS% = [(1+I_A)/(1+I_B) − 1] × 100%",
+      "cn": "正升值负贬值，目标货币为单位货币；这是PPP预测而非实际变化。",
+      "memo": "比值减1；不要写成1减比值。",
+      "example": "USD/JPY, US 5%, Japan 1%: JPY +3.96%.",
+      "stage": 2
+    },
+    {
+      "id": "l02-f07",
+      "lecture": 2,
+      "page": "P13–15",
+      "title": "Approximate percentage change",
+      "prompt": "Use the approximate relative PPP relationship.",
+      "answer": "ΔS ≈ I_A − I_B (rates in decimals); ×100% to express as percentage",
+      "cn": "精确式为 (I_A−I_B)/(1+I_B)。当分母接近1时近似较好。",
+      "memo": "负号保留；题目未要求近似时优先精确式。",
+      "example": "Domestic 4%, foreign 7%: −3% approximate, −2.80% exact.",
+      "stage": 2
+    },
+    {
+      "id": "l02-f08",
+      "lecture": 2,
+      "page": "P14 extension / Revision P15",
+      "title": "Multi-period forecast, constant inflation",
+      "prompt": "Forecast after n periods with constant inflation per period.",
+      "answer": "S_n = S_0 × [(1+I_A)/(1+I_B)]^n",
+      "cn": "n为期间数；两国通胀率每期恒定；年度通胀需匹配年度期数。",
+      "memo": "不要将年度通胀率直接乘以n后代入。",
+      "example": "1.6 AUD/EUR ×(1.05/1.02)^3=1.7454 AUD/EUR.",
+      "stage": 2
+    },
+    {
+      "id": "l02-f09",
+      "lecture": 2,
+      "page": "P14 extension",
+      "title": "Multi-period forecast, variable inflation",
+      "prompt": "Forecast with different inflation rates in each period.",
+      "answer": "S_n = S_0 × ∏[(1+I_A,k)/(1+I_B,k)]",
+      "cn": "每期通胀不同则逐期乘相应增长比。",
+      "memo": "使用完整精度。",
+      "example": "S_2 = S_0 × (1+I_A,1)/(1+I_B,1) × (1+I_A,2)/(1+I_B,2).",
+      "stage": 2
+    },
+    {
+      "id": "l02-f10",
+      "lecture": 2,
+      "page": "Stage 2 synthesis",
+      "title": "Actual, predicted, and misvaluation — unified",
+      "prompt": "Choose the correct benchmark for three types of percentage questions.",
+      "answer": "Actual change=(Actual/Initial−1)×100%; PPP change=(PPP/Initial−1)×100%; Misvaluation=(Actual/PPP−1)×100%",
+      "cn": "所有报价必须同方向，目标货币放分母；PPP与Actual为同一日期。",
+      "memo": "先选点；看到 valuation 不用 Initial 作分母。",
+      "example": "Initial 4; PPP 4.194174757…; Actual 4.5 MYR/USD → 12.50%, 4.85%, 7.29%.",
+      "stage": 2
+    },
+    {
+      "id": "l02-f11",
+      "lecture": 2,
+      "stage": 3,
+      "page": "P25–26; Revision P5",
+      "title": "Real Exchange Rate 实际汇率",
+      "prompt": "Given S in A/B, calculate q.",
+      "answer": "q = S × P_B / P_A",
+      "cn": "P_B 为单位货币国价格；P_A 为价格货币国价格。货币单位相消，q无货币单位。",
+      "memo": "先统一币种，再比较；价格比例与报价方向相反。",
+      "example": "1.44 CAD/USD × 200 USD / 240 CAD = 1.2000."
+    },
+    {
+      "id": "l02-f12",
+      "lecture": 2,
+      "stage": 3,
+      "page": "P25–26; Revision P5",
+      "title": "Price level update 价格水平更新",
+      "prompt": "How do you update a country's price level after inflation?",
+      "answer": "P_1 = P_0 × (1+I)",
+      "cn": "I为该国本期通胀率；多期需逐期复合。",
+      "memo": "使用当期价格与当期汇率。",
+      "example": "240 CAD × 1.05 = 252 CAD."
+    },
+    {
+      "id": "l02-f13",
+      "lecture": 2,
+      "stage": 3,
+      "page": "P25–26; Revision P5",
+      "title": "PPP conditions 实际汇率判定",
+      "prompt": "State the q conditions for absolute and relative PPP.",
+      "answer": "Absolute: q_t=1; Relative: q_1=q_0 (Δq=0)",
+      "cn": "如果使用同一可比商品篮子及报价方向。",
+      "memo": "相对PPP只要求不变，不要求等于1；给实际S1就使用实际值。",
+      "example": "q0=1.2, q1=1.2: relative holds; absolute fails."
+    },
+    {
+      "id": "l02-f14",
+      "lecture": 2,
+      "stage": 3,
+      "page": "P25–26; Revision P5",
+      "title": "Real rate and absolute PPP benchmark",
+      "prompt": "Express q as an actual-to-implied rate ratio.",
+      "answer": "q = S_actual / S_absolute_PPP",
+      "cn": "仅当理论汇率由同一可比篮子及报价推导。",
+      "memo": "不可随意用相对PPP预测汇率替换绝对PPP基准。",
+      "example": "S_absolute_PPP=1.2 CAD/USD, S_actual=1.44 CAD/USD → q=1.2."
+    }
+  ],
+  "recallStories": [
+    {
+      "lecture": 2,
+      "stage": 1,
+      "title": "故事版｜跨国购物与货币的真实购买力",
+      "source": "Lecture 2 P5–12；辅助理解的自拟故事",
+      "scenes": [
+        {
+          "title": "第一幕｜同款电脑",
+          "body": "统一币种之后，加拿大电脑比美国便宜。商人低买高卖，低价市场需求增加，高价市场供给增加，价格趋同。"
+        },
+        {
+          "title": "第二幕｜同样1美元能买多少？",
+          "body": "在美国直接购买商品；去英国先换成英镑再买。两边买到同样多时内外部购买力相等。Absolute PPP推广至可比商品篮子。"
+        },
+        {
+          "title": "第三幕｜美元值多少？",
+          "body": "理论6.5 CNY/USD，实际7.5 CNY/USD，美元高估；人民币低估。人民币作为目标时两个汇率同时取倒数。"
+        },
+        {
+          "title": "第四幕｜汉堡代表整个国家吗？",
+          "body": "Big Mac便于跨国比较，但工资、租金、税收和市场条件不同，汉堡也不是完整消费篮子。"
+        }
+      ],
+      "memo": "同一商品→LOOP；商品篮子→Absolute PPP；先换钱再买东西；目标货币放分母；理论价值为基准。",
+      "english": "Absolute PPP extends the law of one price to a comparable basket of goods and services. It predicts a rate that equalises internal and external purchasing power. The Big Mac Index is a simple but imperfect proxy."
+    },
+    {
+      "lecture": 2,
+      "stage": 2,
+      "title": "故事版｜咖啡涨价与三种汇率",
+      "source": "Lecture 2 P13–15；自拟解释案例及综合识别",
+      "scenes": [
+        {
+          "title": "第一幕｜咖啡涨价",
+          "body": "中国咖啡28 CNY，美国4 USD，初始平价7 CNY/USD。中国涨10%，美国不涨，理论汇率7.7 CNY/USD。人民币相对购买力下降，因此预计贬值。"
+        },
+        {
+          "title": "第二幕｜三个时间与价值点",
+          "body": "一年前4 MYR/USD。马来西亚通胀8%，美国3%，今天PPP理论4×1.08/1.03=4.194174757…；实际4.50。"
+        },
+        {
+          "title": "第三幕｜先识别问题",
+          "body": "实际升值比较4.50与4；理论升值比较4.194174757…与4；高估比较4.50与4.194174757…。前两者跨时间，后者同一时间点。"
+        },
+        {
+          "title": "第四幕｜换目标货币",
+          "body": "如果改问MYR，所有有关汇率都取倒数，再做统一的百分比计算。不能只给USD结果改符号。"
+        }
+      ],
+      "memo": "①Initial；②PPP；③Actual。实际③/①−1；理论②/①−1；估值③/②−1。",
+      "english": "Relative PPP links exchange rate changes to inflation differentials. A currency can depreciate over time while still being overvalued relative to its PPP-implied value."
+    },
+    {
+      "lecture": 2,
+      "stage": 3,
+      "title": "故事版｜拿着一瓶红酒去欧洲",
+      "source": "Lecture 2 P25–26；课堂红酒案例与辅助理解",
+      "scenes": [
+        {
+          "title": "第一幕｜能换多少钱不等于能买多少",
+          "body": "美国一瓶红酒20美元，欧洲一瓶15欧元，汇率0.8 EUR/USD。20美元换16欧元可以买16/15=1.0667瓶欧洲红酒。q是商品相对价格，不是汇率货币单位。"
+        },
+        {
+          "title": "第二幕｜两国涨价，汇率来补偿",
+          "body": "假设初始q=1.2，通胀改变两国价格，若RPPP成立，名义汇率恰好抵消通胀差异，q仍为1.2。相对PPP成立，但绝对PPP不成立。"
+        },
+        {
+          "title": "第三幕｜检验不是假设",
+          "body": "如果题目直接给出下一年实际汇率，就使用它计算q1，再比较q0；不能先用PPP预测汇率然后宣布PPP成立。"
+        }
+      ],
+      "memo": "S是货币/货币；q是商品/商品。Absolute PPP: q=1；Relative PPP: q1=q0。",
+      "english": "The real exchange rate measures relative purchasing power. Absolute PPP requires q=1, while relative PPP requires q to remain constant over time."
+    },
+    {
+      "lecture": 2,
+      "stage": 4,
+      "title": "故事版｜一个跨国咖啡店老板为什么发现 PPP 不准？",
+      "source": "Lecture 2 P16–24；Revision P4；Seminar 1 Q6、7、9 概念；故事数字为辅助理解的假设",
+      "scenes": [
+        {
+          "title": "序幕｜理论是地图，不是实时导航",
+          "body": "老板小林按照PPP画了一条理论汇率线，实际汇率却像坐过山车。老师P16–18的两组历史图正展示这种偏离。短期波动大，长期有一定支持但实证结果不一致。"
+        },
+        {
+          "title": "第一幕｜研究员只看了太短的一段",
+          "body": "小林请研究员验证PPP。只看短期可能错过缓慢调整；统计模型选择也影响能否识别长期回归。若价格指数没有衡量可比商品篮子，数据本身就不是同一种东西。\n记住：这些是验证困难（P19），不是所有现实偏离的原因。"
+        },
+        {
+          "title": "第二幕｜美国汉堡、日本寿司（P20–21）",
+          "body": "假设美国CPI中寿司占20%，日本占80%。寿司涨10%，其他不变，两国CPI分别涨2%和8%。同一种价格冲击，因消费权重不同而产生不同通胀。消费习惯、经济发展水平和产品质量也影响可比性。"
+        },
+        {
+          "title": "第三幕｜跨国倒卖被运费吃掉（P20）",
+          "body": "英国商品£100，美国售价$200，汇率£0.55/$。美国折算£110，看起来可赚£10；但运费£20，实际亏£10。价差小于运费时套利不起作用，价格不必相同。"
+        },
+        {
+          "title": "第四幕｜品牌故意卖不同价（P22）",
+          "body": "小林发现品牌在富裕市场卖得更贵。消费者支付意愿不同；区域销售限制阻止便宜市场的货转卖到贵市场；企业有一定市场势力，因此可维持价格差异。"
+        },
+        {
+          "title": "第五幕｜外汇交易员比咖啡菜单快（P22）",
+          "body": "央行发布意外消息，外汇市场几秒内重新报价；小林的菜单、合同和工资不能立刻改。汇率已变，商品价格尚未调整，所以短期偏离很大。"
+        },
+        {
+          "title": "第六幕｜高科技工厂让理发也变贵（P23）",
+          "body": "富国工厂生产率提高，工资上涨；理发店为了留住员工也涨工资，但理发效率没明显提高，只能提高收费。理发、住房难以跨境套利，非贸易品相对价格随生产率差异而变。某些进口零件又没有替代品，价格变化未必引发足够的需求调整。"
+        },
+        {
+          "title": "第七幕｜汇率不是只听通胀一个人的话（P24）",
+          "body": "即使价格水平没变，利率、收入、政府管制、投资者预期及相互作用也会改变货币供求。所以PPP有解释力，但并不是完整汇率预测模型。"
+        }
+      ],
+      "memo": "考场路线：先写 Short-run deviations large/volatile; long-run some validity (mixed)。再写篮子不同→运费阻套利→企业分市场定价→金融快商品慢→生产率/非贸易品/替代品→利率、收入、管制、预期。若问 empirical testing，再补短样本、技术问题、价格指数。",
+      "english": "PPP is an imperfect short-run forecasting tool but may provide a long-run benchmark. Deviations arise from differences in CPI weights, transport costs, imperfect competition, different market adjustment speeds, productivity differentials and other exchange-rate determinants. Empirical tests may also be affected by short samples, technical problems and inappropriate price indices."
+    }
+  ],
+  "errorNotes": [
+    {
+      "id": "l02-E01",
+      "topic": "Arbitrage mechanism",
+      "note": "低价买入 → demand ↑ → price ↑；高价卖出 → supply ↑ → price ↓；明确买卖方向和价格趋同。",
+      "related": [
+        "l02-set01-q1",
+        "l02-set02-q1"
+      ]
+    },
+    {
+      "id": "l02-E02",
+      "topic": "Purchasing power",
+      "note": "IPP=1/P；EPP先换钱再买东西；1/(1.2×100)=1/120，不是1/1200；写 baskets。",
+      "related": [
+        "l02-set01-q2",
+        "l02-set02-q2"
+      ]
+    },
+    {
+      "id": "l02-E03",
+      "topic": "Quotation direction",
+      "note": "A/B 必须确实表示每1 B可兑换多少A。目标货币若不是分母，所有参与比较的汇率都取倒数。",
+      "related": [
+        "l02-set01-q3",
+        "l02-set02-q3",
+        "l02-set03-q2",
+        "l02-set04-q4"
+      ]
+    },
+    {
+      "id": "l02-E04",
+      "topic": "Benchmark choice",
+      "note": "Target currency 是要研究的货币，Benchmark 是比较价值。①Initial ②PPP ③Actual；valuation 只比较③与②；Initial用于预测②。",
+      "related": [
+        "l02-set01-q3",
+        "l02-set03-q4",
+        "l02-set04-q4",
+        "l02-benchmark-q3"
+      ]
+    },
+    {
+      "id": "l02-E05",
+      "topic": "Valuation sign",
+      "note": "目标货币为Unit Currency时，(Actual−PPP)/PPP；正高估负低估。先算再解释，方向相反但百分比幅度不一定相等。",
+      "related": [
+        "l02-set01-q3",
+        "l02-set02-q3"
+      ]
+    },
+    {
+      "id": "l02-E06",
+      "topic": "Relative PPP sign",
+      "note": "(1+I_A)/(1+I_B)−1，不是1−比值；近似 I_A−I_B。高相对通胀货币应预计贬值。",
+      "related": [
+        "l02-set03-q2",
+        "l02-set03-q3",
+        "l02-set04-q2",
+        "l02-set04-q3"
+      ]
+    },
+    {
+      "id": "l02-E07",
+      "topic": "Precision and units",
+      "note": "中间计算保留完整精度；最后按题目要求舍入（本训练汇率4位、百分比2位）；标明汇率单位。避免把0.185714…提前舍入成0.19。",
+      "related": [
+        "l02-set03-q3",
+        "l02-set03-q4",
+        "l02-set03-q5",
+        "l02-set04-q3"
+      ]
+    },
+    {
+      "id": "l02-E08",
+      "topic": "Command words",
+      "note": "圈出每个指令：Identify找出；State明确说明；Calculate数值和单位；Interpret经济含义；Explain原因。不要漏答小问。",
+      "related": [
+        "l02-set01-q4",
+        "l02-set02-q1",
+        "l02-set03-q1",
+        "l02-set03-q2"
+      ]
+    },
+    {
+      "id": "l02-E09",
+      "topic": "Multi-period PPP",
+      "note": "恒定每期通胀才用比值的n次方；变化通胀逐期相乘。",
+      "related": [
+        "l02-set03-q5",
+        "l02-set04-q3"
+      ]
+    },
+    {
+      "id": "l02-E10",
+      "topic": "Unused current rate check",
+      "note": "题目给出当期实际汇率而估值计算没有使用它，是Benchmark选择错误的警讯。",
+      "related": [
+        "l02-set04-q4"
+      ]
+    },
+    {
+      "id": "l02-E11",
+      "topic": "PPP interpretation",
+      "note": "理论预测应写 expected / should / according to PPP，不应写 has appreciated 表示已实际发生。PPP估值用 relative to its PPP-implied value。",
+      "related": [
+        "l02-set03-q2",
+        "l02-set04-q4"
+      ]
+    },
+    {
+      "id": "l02-E12",
+      "topic": "Reciprocal quotation",
+      "note": "改变目标货币时两个汇率同时取倒数，不改变比较基准；先预测后取倒数等价于先取倒数并反转通胀比。",
+      "related": [
+        "l02-set05-q2",
+        "l02-set07-q2"
+      ]
+    },
+    {
+      "id": "l02-E13",
+      "topic": "Real rate unit",
+      "note": "q无货币单位；S才有货币报价单位。实际汇率1.2表示篮子相对价格。",
+      "related": [
+        "l02-set06-q1",
+        "l02-set07-q3"
+      ]
+    },
+    {
+      "id": "l02-E14",
+      "topic": "Interpretation tense",
+      "note": "实际变化 has appreciated/depreciated；未来预测 is expected to appreciate/depreciate；同期估值 is overvalued/undervalued。写目标货币、against另一货币及百分比。",
+      "related": [
+        "l02-set05-q1",
+        "l02-set07-q2"
+      ]
+    }
+  ],
+  "answerTemplates": [
+    {
+      "id": "l02-t01",
+      "title": "LOOP arbitrage",
+      "steps": [
+        "Convert both prices into the same currency.",
+        "Identify the cheaper market.",
+        "State buy in cheap market and sell in expensive market.",
+        "Explain demand/supply adjustments and price convergence."
+      ],
+      "english": "Arbitrageurs buy [goods] in [cheaper market] and sell them in [more expensive market]. This raises demand and prices in the cheaper market and increases supply, reducing prices in the more expensive market. Consequently, prices converge."
+    },
+    {
+      "id": "l02-t02",
+      "title": "IPP / EPP and absolute PPP",
+      "steps": [
+        "Identify the currency of the one-unit holding.",
+        "IPP: divide one unit by domestic basket price.",
+        "EPP: convert one unit to foreign currency, then divide by foreign basket price.",
+        "Calculate price ratio with requested currency units."
+      ],
+      "english": "The internal purchasing power is [x] baskets, while the external purchasing power is [y] baskets. The absolute PPP-implied exchange rate is [z A/B]."
+    },
+    {
+      "id": "l02-t03",
+      "title": "Currency misvaluation",
+      "steps": [
+        "Identify target currency.",
+        "Make the target currency the unit currency; invert all relevant quotes if needed.",
+        "Compute (Actual−PPP)/PPP ×100%.",
+        "Interpret positive as overvalued, negative as undervalued."
+      ],
+      "english": "The [target currency] is overvalued/undervalued against the [other currency] by [positive magnitude]% relative to its PPP-implied value."
+    },
+    {
+      "id": "l02-t04",
+      "title": "Relative PPP reasoning",
+      "steps": [
+        "Compare relative inflation.",
+        "Explain change in relative purchasing power.",
+        "State expected exchange rate direction."
+      ],
+      "english": "A relatively higher inflation rate reduces the purchasing power of a currency relative to another currency. Therefore, according to PPP, the currency of the higher-inflation country is expected to depreciate."
+    },
+    {
+      "id": "l02-t05",
+      "title": "Expected currency change",
+      "steps": [
+        "Identify target currency and quote direction.",
+        "Put price-currency inflation in numerator and unit-currency inflation in denominator.",
+        "Compute [(1+I_A)/(1+I_B)−1]×100%.",
+        "Interpret positive/negative as expected appreciation/depreciation."
+      ],
+      "english": "The [target currency] is expected to appreciate/depreciate against the [other currency] by [positive magnitude]% according to relative PPP."
+    },
+    {
+      "id": "l02-t06",
+      "title": "Forecasting",
+      "steps": [
+        "Identify requested quote and forecast horizon.",
+        "Use exact single-period formula, or compound if constant for multiple periods.",
+        "Retain full precision; round the final result and state units."
+      ],
+      "english": "According to relative PPP, the expected exchange rate at the end of Year [n] is [rate] [A/B]."
+    },
+    {
+      "id": "l02-t07",
+      "title": "Three-point recognition strategy",
+      "steps": [
+        "Write ① Initial (past actual); ② PPP-implied (current or future theoretical); ③ Actual (same date as ② for valuation).",
+        "Circle the question’s keyword: actual change, should/expected change according to PPP, or valuation.",
+        "Actual change: (③−①)/①; PPP change: (②−①)/①; misvaluation: (③−②)/②. Multiply by 100%.",
+        "Target currency must be unit currency. Check that actual rate is used for misvaluation."
+      ],
+      "english": "The [target currency] has appreciated/depreciated by X% (actual change); is expected to appreciate/depreciate by Y% (PPP prediction); is overvalued/undervalued by Z% relative to PPP (misvaluation)."
+    },
+    {
+      "id": "l02-t08",
+      "title": "Big Mac Index",
+      "steps": [
+        "State standardisation / cross-country comparability.",
+        "State one limitation, e.g. labour, rent, tax, market conditions or single-product representativeness."
+      ],
+      "english": "The Big Mac Index uses a broadly standardised product for cross-country price comparisons. However, differences in local labour and rental costs limit its accuracy as a measure of PPP."
+    },
+    {
+      "id": "l02-t09",
+      "title": "Real exchange rate five-step template",
+      "steps": [
+        "Identify quotation",
+        "Calculate q0",
+        "Calculate S1 if RPPP assumed; otherwise use actual S1",
+        "Calculate new price levels",
+        "Calculate q1 and compare q0 and q1"
+      ],
+      "english": "Absolute PPP holds in a period if q=1 at that time. Relative PPP holds over a period if q remains constant."
+    },
+    {
+      "id": "l02-t10",
+      "title": "PPP empirical evidence and deviations essay",
+      "steps": [
+        "Define PPP.",
+        "Summarise short-run and mixed long-run evidence.",
+        "Explain distinct causes with causal mechanisms and examples.",
+        "Distinguish empirical testing limitations from economic deviations.",
+        "Conclude with conditional usefulness as long-run benchmark."
+      ],
+      "english": "PPP links exchange rates to relative price levels or inflation differentials. Empirical evidence finds large and volatile short-run deviations and some, but mixed, support in the long run.\n\nFirst, different CPI weights, consumption patterns and product quality limit price-index comparability. Second, transport costs restrict profitable arbitrage. Third, firms with market power may discriminate across segmented markets. Fourth, exchange rates respond quickly to news while goods prices are sticky. Fifth, productivity differences between tradable and non-tradable sectors affect national price levels, and limited substitutes weaken demand adjustment. Finally, interest rates, income, government controls and expectations also influence exchange rates. Empirical findings may additionally depend on sample length and statistical methods.\n\nOverall, PPP is a useful long-run benchmark but an imperfect short-run forecasting tool."
+    }
+  ],
+  "workedExamples": [
+    {
+      "title": "LOOP laptop example",
+      "source": "Stage 1 teaching example, lecture P6 as discussed",
+      "working": "Canada 700 CAD, US 500 USD, 1.50 CAD/USD. US price=750 CAD; buy in Canada, sell in US; gross difference 50 CAD. If US price and rate are fixed, Canada price tends toward 750 CAD."
+    },
+    {
+      "title": "Single-product implied rate",
+      "source": "Stage 1 P7–8 example as discussed",
+      "working": "JPY 890 / USD 6.49 = 137.13 JPY/USD (rounded)."
+    },
+    {
+      "title": "Internal/external purchasing power",
+      "working": "US basket 100 USD, UK basket 80 GBP, S=1.25 USD/GBP. IPP=1/100=0.01 baskets; EPP=(1/1.25)/80=0.01 baskets."
+    },
+    {
+      "title": "Absolute PPP quotation reversal",
+      "working": "840 CNY / 120 USD=7 CNY/USD; reverse = 0.142857… USD/CNY."
+    },
+    {
+      "title": "Currency valuation JPY/USD",
+      "working": "Actual 107.05 JPY/USD; PPP=890/6.49=137.134052 JPY/USD. USD valuation -21.94%; JPY valuation +28.10%. Use exact underlying price ratio where available."
+    },
+    {
+      "title": "Big Mac Index classroom example",
+      "source": "Stage 1 P12 data as previously discussed; historical, not live",
+      "working": "CNY 25.50, USD 5.79, displayed actual 7.25 CNY/USD. PPP=25.50/5.79≈4.4041 CNY/USD. CNY valuation≈−39.25% using displayed inputs; source table as previously discussed −39.24%."
+    },
+    {
+      "title": "Coffee and inflation",
+      "working": "28 CNY vs 4 USD → 7 CNY/USD; China +10%, US 0% → 30.8/4=7.7 CNY/USD, CNY expected to depreciate."
+    },
+    {
+      "title": "Japan and US inflation",
+      "working": "Japan 1%, US 5%: JPY expected +3.96% against USD, USD expected −3.81% against JPY."
+    },
+    {
+      "title": "Exact versus approximation",
+      "working": "Domestic inflation 4%, foreign 7%, domestic/foreign quote: exact (1.04/1.07−1)×100%=−2.80%; approximate −3%."
+    },
+    {
+      "title": "Single and multi-period forecast",
+      "working": "7 CNY/USD, China 4%, US 2%: Year 1=7.1373; Year 2=7×(1.04/1.02)^2=7.2772 CNY/USD."
+    },
+    {
+      "title": "Relative PPP and misvaluation",
+      "working": "Initial 2 AUD/GBP, Australia 8%, UK 2%, Actual 2.30. PPP=2×1.08/1.02=2.117647… AUD/GBP. GBP actual appreciation 15.00%; PPP-predicted 5.88%; valuation +8.61%."
+    },
+    {
+      "title": "Depreciation and overvaluation can coexist",
+      "working": "Initial 10 CNY/USD, current PPP 6.4, current actual 8. USD actually depreciated 20%, but is overvalued 25% relative to PPP."
+    },
+    {
+      "title": "Benchmark three-point example",
+      "working": "Initial 4 MYR/USD, PPP=4×1.08/1.03=4.194174757…, Actual 4.50. Actual USD appreciation 12.50%; PPP-predicted appreciation 4.85%; USD valuation +7.29%; MYR valuation −6.80%."
+    }
+  ],
+  "benchmarkStrategy": {
+    "nodes": [
+      {
+        "id": 1,
+        "label": "Initial",
+        "meaning": "过去的实际汇率",
+        "example": 4
+      },
+      {
+        "id": 2,
+        "label": "PPP-implied",
+        "meaning": "当前或未来理论汇率",
+        "example": 4.194174757281553
+      },
+      {
+        "id": 3,
+        "label": "Actual",
+        "meaning": "与PPP同日期实际汇率",
+        "example": 4.5
+      }
+    ],
+    "quote": "MYR/USD",
+    "target": "USD",
+    "rules": [
+      {
+        "type": "Actual change",
+        "compare": [
+          3,
+          1
+        ],
+        "benchmark": 1,
+        "formula": "(③−①)/① × 100%",
+        "result": "12.50% actual appreciation"
+      },
+      {
+        "type": "PPP change",
+        "compare": [
+          2,
+          1
+        ],
+        "benchmark": 1,
+        "formula": "(②−①)/① × 100%",
+        "result": "4.85% PPP-predicted appreciation"
+      },
+      {
+        "type": "Misvaluation",
+        "compare": [
+          3,
+          2
+        ],
+        "benchmark": 2,
+        "formula": "(③−②)/② × 100%",
+        "result": "7.29% overvaluation"
+      }
+    ]
+  },
+  "stage3StudyNotes": {
+    "formula": "q=S_A/B×P_B/P_A; S1=S0×(1+I_A)/(1+I_B) if RPPP holds; P1=P0(1+I); q1=S1×P_B1/P_A1",
+    "template": [
+      "Identify quotation",
+      "Calculate q0",
+      "Calculate S1 if RPPP assumed; otherwise use actual S1",
+      "Calculate new price levels",
+      "Calculate q1 and compare q0 and q1"
+    ],
+    "quickRecall": [
+      "Nominal exchange rate measures currency value in another currency; real exchange rate adjusts for relative price levels.",
+      "Absolute PPP: q=1. Relative PPP: q1=q0, not necessarily 1.",
+      "Real exchange rate is dimensionless; currency units cancel."
+    ],
+    "interpretation": "Absolute PPP holds in a period if q=1 at that time. Relative PPP holds over a period if q remains constant."
+  }
+}
